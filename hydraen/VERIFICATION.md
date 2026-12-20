@@ -25,7 +25,7 @@
 | DIR-000: Truth Gate | Source and position verified | Claim-level evidence and uncertainty output; test unsupported and conflicting claims |
 | DIR-004: Verification Before Action | Offline planner leaves execution disabled; external-scope classification cannot execute anything | Verify enforcement at every future action boundary before enabling any |
 | DIR-055: Deterministic Verification | Offline verifier checks pinned bytes and ordered IDs; negative cases cover missing, changed, and malformed structure | Keep a dated, independently reviewable receipt for each new pin |
-| DIR-072: Ring of Perspectives | Baseline tests cover selective lens planning | Test real, independent perspective outputs and dissent-preserving synthesis |
+| DIR-072: Ring of Perspectives | The baseline tests Hydraen Alpha’s internal lens selection only; this is not evidence that the distinct Federation Ring ran | Test when the required Federation Six or Twelve is invoked, independent perspective outputs, and dissent-preserving synthesis |
 
 This is an initial engineering mapping, not a certification. The runtime
 has no live model calls, approved authority keys, scheduled exchange, or
