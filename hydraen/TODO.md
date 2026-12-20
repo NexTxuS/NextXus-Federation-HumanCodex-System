@@ -3,8 +3,9 @@ Status: development; external execution disabled.
 ## P0 — foundation and release gates
 - [x] Isolated development branch and Genesis draft
 - [x] Initial genome, offline planner and seven test cases
-- [ ] Execute tests and record actual results
-- [ ] Locate canonical 73 Directives and Truth Gate; pin source revisions and hashes; map requirements to tests
+- [x] Execute tests and record actual results ([first verification receipt](VERIFICATION.md))
+- [x] Locate and pin the 73 Directives and Truth Gate; verify the sealed source bytes and numbering
+- [ ] Complete directive-to-behavior acceptance mapping and independent review ([initial mapping](VERIFICATION.md#first-behavior-checks))
 - [ ] Verify Founder/Regent authority and succession; authenticated authorization and revocation
 - [ ] Audit inherited code licenses and Legacy/EchoCore64 interfaces
 - [ ] Establish private memory storage outside public Git; secret scanning

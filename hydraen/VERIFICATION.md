@@ -1,0 +1,32 @@
+# Hydraen Alpha verification record
+
+## 2026-12-20: baseline and canon pin
+
+- Tested baseline revision: `14a63c3c9cd63e00ef8e2e34959320f5898d0314`.
+- Python 3.12.16: all seven original runtime tests passed. After adding the
+  offline canon verifier and its four tests, all eleven tests passed.
+- The verifier also passed against all four real pinned files, confirming
+  DIR-000 + DIR-001–073. It exited 1 against a missing source directory.
+- Canon reference: [00-immutable at the pinned commit](https://github.com/Keywebco/nextxus-brain/tree/fe89ad8da3fe297fb08600b967d86b5b08f277d1/00-immutable).
+  The [Clean Mind canon record](https://github.com/Keywebco/nextxus-brain/blob/fe89ad8da3fe297fb08600b967d86b5b08f277d1/mind/records/NX-CANON-directives-seal.yaml)
+  separately identifies the seal and its expected fingerprint. The three
+  source files match the seal; the seal matches the fingerprint in that
+  record. This does not independently establish authorship or governance.
+- Reproduce from this directory: `python3 -m unittest discover -v`.
+  Obtain the four exact files from the pinned `00-immutable/` link (the
+  seal, JSON, YAML, and Cathedral text), without saving the HTML or
+  normalizing line endings. Run `python3 canon_check.py <local-directory>`.
+  The checker uses only local files and never writes to them.
+
+### First behavior checks
+
+| Directive | Current evidence | Still needed |
+| --- | --- | --- |
+| DIR-000: Truth Gate | Source and position verified | Claim-level evidence and uncertainty output; test unsupported and conflicting claims |
+| DIR-004: Verification Before Action | Offline planner leaves execution disabled; external-scope classification cannot execute anything | Verify enforcement at every future action boundary before enabling any |
+| DIR-055: Deterministic Verification | Offline verifier checks pinned bytes and ordered IDs; negative cases cover missing, changed, and malformed structure | Keep a dated, independently reviewable receipt for each new pin |
+| DIR-072: Ring of Perspectives | Baseline tests cover selective lens planning | Test real, independent perspective outputs and dissent-preserving synthesis |
+
+This is an initial engineering mapping, not a certification. The runtime
+has no live model calls, approved authority keys, scheduled exchange, or
+external execution. No deployment, merge, or KeyWebCo write was performed.
