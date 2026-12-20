@@ -14,7 +14,9 @@ Status: development; external execution disabled.
 - [ ] Lens budget-aware routing and adaptive Ring of Six
 - [x] Prototype offline Agent Zero evidence triage and creative/unsupported change labels ([contract](AGENT_ZERO_REVIEW.md))
 - [ ] Agent Zero runtime integration, verified provenance and source independence, calibration, and protected-baseline enforcement
-- [ ] YAML/Markdown/JSONL memory and rebuildable SQLite index
+- [x] Prototype one-instance decision receipts, JSONL round-trip and historical readback ([contract](DECISION_RECEIPT.md))
+- [ ] Integrate receipts into the runtime and private durable storage; verify authority separately
+- [ ] Broader YAML/Markdown/JSONL memory and rebuildable SQLite index
 - [ ] Memory retention, contested evidence, export consent and recovery tests
 - [ ] Provider adapters, explicit budgets, offline fallback and stop controls
 ## P2 — evolution and exchange

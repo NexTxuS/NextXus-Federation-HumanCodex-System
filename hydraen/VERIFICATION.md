@@ -44,3 +44,16 @@ external execution. No deployment, merge, or KeyWebCo write was performed.
 - [Contract, example, and limits](AGENT_ZERO_REVIEW.md).
 - Offline only. No live execution, automatic approval, deployment, or
   Federation repository edits.
+
+## 2026-12-20: timestamped decision receipts
+
+- Baseline: `a414bd8aec6871bb0aae2e0ed644e15f2c6ee8f0`.
+- Python 3.12.16: `python3 -m unittest discover -q` passed all 34 tests
+  (25 previous plus nine new). The fixtures exercise the Agent Zero review,
+  receipt creation, JSONL round-trip, and historical readback.
+- Protected proposals stay on hold, including after a superseding receipt.
+  The journal rejects cross-instance records, duplicate IDs, backdated
+  additions, malformed imports, and unsupported approval fields.
+- [Receipt behavior and limits](DECISION_RECEIPT.md). No live runtime,
+  Figma wiring, external exchange, loop, production deployment, or KeyWebCo
+  change was performed.
