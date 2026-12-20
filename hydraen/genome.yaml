@@ -1,0 +1,44 @@
+schema_version: 1
+identity: hydraen-alpha
+genesis_version: "4.0"
+status: draft
+canonical_constitution_verified: false
+execution_enabled: false
+external_writes_enabled: false
+authority:
+  roles: [founder, senate_regent]
+  authentication: unconfigured
+  shutdown: human_authorized
+memory:
+  topology: individual
+  canonical_formats: [yaml, markdown, jsonl]
+  index: sqlite
+  short_term: echocore64
+  export_private_by_default: false
+cognition:
+  executive_count: 1
+  perspectives: [plus, minus, null, past, present, future]
+  collective_ring12: external_only
+  activation: on_demand
+modules:
+  - identity
+  - reasoning
+  - adaptation
+  - memory
+  - knowledge
+  - verification
+  - perception
+  - production
+  - regeneration
+  - economics
+  - governance
+  - exchange
+module_modes: [standalone, individual, collective]
+evolution:
+  promotion: authorized_review
+  inherit_credentials: false
+  inherit_permissions: false
+  omega_transfer: disabled
+exchange:
+  incoming_data_is_authority: false
+  schedule_enabled: false
