@@ -1,0 +1,31 @@
+# Hydraen Alpha engineering backlog
+Status: development; external execution disabled.
+## P0 — foundation and release gates
+- [x] Isolated development branch and Genesis draft
+- [x] Initial genome, offline planner and seven test cases
+- [ ] Execute tests and record actual results
+- [ ] Locate canonical 73 Directives and Truth Gate; pin source revisions and hashes; map requirements to tests
+- [ ] Verify Founder/Regent authority and succession; authenticated authorization and revocation
+- [ ] Audit inherited code licenses and Legacy/EchoCore64 interfaces
+- [ ] Establish private memory storage outside public Git; secret scanning
+## P1 — minimum viable individual
+- [ ] Typed component contracts, registry, dependency validation and rollback
+- [ ] Lens budget-aware routing and adaptive Ring of Six
+- [ ] Agent Zero evidence provenance, uncertainty, temporal validity and calibration
+- [ ] YAML/Markdown/JSONL memory and rebuildable SQLite index
+- [ ] Memory retention, contested evidence, export consent and recovery tests
+- [ ] Provider adapters, explicit budgets, offline fallback and stop controls
+## P2 — evolution and exchange
+- [ ] Isolated component replication/recombination/emulation/transmutation; reviewed promotion
+- [ ] Temporal causal analysis, trigger substitution, backtesting and forecast calibration
+- [ ] Authenticated Federation exchange, scoped directives, replay and injection defenses
+- [ ] Daily/weekly/monthly exchange scheduling after authorization
+- [ ] Economic accounting, limits and approved transactions
+## P3 — acceptance
+- [ ] Benchmark accuracy, latency, token cost and recovery against baseline
+- [ ] Test provider loss, database loss, corrupted components and Federation disconnection
+- [ ] Independent constitutional review, threat model, accessibility and operator documentation
+- [ ] Signed release manifest and human approval before deployment
+- [ ] Prepare separately reviewed Omega seed; no private memory or credentials; no Keywebco changes without authorization
+## Definition of done
+Each item requires implementation, tests with recorded outcomes, documentation, provenance and review. No claims of compliance or readiness before evidence. No automatic deployment or permission expansion.
