@@ -30,3 +30,17 @@
 This is an initial engineering mapping, not a certification. The runtime
 has no live model calls, approved authority keys, scheduled exchange, or
 external execution. No deployment, merge, or KeyWebCo write was performed.
+
+## 2026-12-20: bounded Agent Zero evidence review
+
+- Baseline: `7f2f4114e424c901ebcea67bf4b4ff5d48db2c07`.
+- Python 3.12.16: `python3 -m unittest discover -v` passed all 25 tests:
+  11 prior tests and 14 new tests for temporal evidence, disputed observations,
+  shared origins, stopping conditions, and change classifications.
+- Key result: the same unverified idea is a creative candidate when framed
+  as exploration and an unverified replacement when framed as an update.
+  Supporting evidence can make an ordinary proposal a revision candidate
+  but cannot override a protected change or enact either.
+- [Contract, example, and limits](AGENT_ZERO_REVIEW.md).
+- Offline only. No live execution, automatic approval, deployment, or
+  Federation repository edits.

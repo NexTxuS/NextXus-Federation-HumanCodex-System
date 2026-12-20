@@ -12,7 +12,8 @@ Status: development; external execution disabled.
 ## P1 — minimum viable individual
 - [ ] Typed component contracts, registry, dependency validation and rollback
 - [ ] Lens budget-aware routing and adaptive Ring of Six
-- [ ] Agent Zero evidence provenance, uncertainty, temporal validity and calibration
+- [x] Prototype offline Agent Zero evidence triage and creative/unsupported change labels ([contract](AGENT_ZERO_REVIEW.md))
+- [ ] Agent Zero runtime integration, verified provenance and source independence, calibration, and protected-baseline enforcement
 - [ ] YAML/Markdown/JSONL memory and rebuildable SQLite index
 - [ ] Memory retention, contested evidence, export consent and recovery tests
 - [ ] Provider adapters, explicit budgets, offline fallback and stop controls
