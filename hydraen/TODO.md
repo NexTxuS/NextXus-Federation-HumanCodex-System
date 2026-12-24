@@ -11,18 +11,21 @@ Status: development; external execution disabled.
 - [ ] Establish private memory storage outside public Git; secret scanning
 ## P1 — minimum viable individual
 - [ ] Typed component contracts, registry, dependency validation and rollback
+- [x] Offline bounded calculate/recalculate/vary/compare fixture and decision-receipt integration ([receipt](CONSTRUCTION_RECEIPT.md))
 - [ ] Lens budget-aware routing and adaptive Ring of Six
 - [x] Prototype offline Agent Zero evidence triage and creative/unsupported change labels ([contract](AGENT_ZERO_REVIEW.md))
 - [ ] Agent Zero runtime integration, verified provenance and source independence, calibration, and protected-baseline enforcement
 - [x] Prototype one-instance decision receipts, JSONL round-trip and historical readback ([contract](DECISION_RECEIPT.md))
-- [ ] Integrate receipts into the runtime and private durable storage; verify authority separately
+- [x] Prototype identified-journal recovery and private POSIX write-once storage with corruption checks
+- [ ] Integrate receipts into live runtime and real private durable storage; verify authority separately
 - [ ] Broader YAML/Markdown/JSONL memory and rebuildable SQLite index
 - [ ] Memory retention, contested evidence, export consent and recovery tests
 - [ ] Provider adapters, explicit budgets, offline fallback and stop controls
 ## P2 — evolution and exchange
 - [ ] Isolated component replication/recombination/emulation/transmutation; reviewed promotion
 - [ ] Temporal causal analysis, trigger substitution, backtesting and forecast calibration
-- [ ] Authenticated Federation exchange, scoped directives, replay and injection defenses
+- [x] Offline explicit public-reference exchange contract and malformed/duplicate tests
+- [ ] Authenticated Federation exchange, scoped directives, persistent replay and injection defenses
 - [ ] Daily/weekly/monthly exchange scheduling after authorization
 - [ ] Economic accounting, limits and approved transactions
 ## P3 — acceptance

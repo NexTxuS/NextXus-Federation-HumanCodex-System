@@ -57,3 +57,17 @@ external execution. No deployment, merge, or KeyWebCo write was performed.
 - [Receipt behavior and limits](DECISION_RECEIPT.md). No live runtime,
   Figma wiring, external exchange, loop, production deployment, or KeyWebCo
   change was performed.
+
+## 2026-12-24: offline cognitive integration, recovery and exchange contracts
+
+- Baseline: `6fe5d63c3c98b538193993266c2d10694b09266d`.
+- Python 3.12.16: `python3 -m unittest discover -q` passed all 55 tests
+  (34 existing plus 21 new). `python3 alpha_fixture.py` calculated synthetic
+  error 50, independently recomputed 50, varied to 2 and recomputed 2.
+  Both receipts were reconstructed byte-consistently through a checkpoint.
+- Tests include unresolved disagreement, shared/missing sources, late
+  evidence, protected holds, interruption, variation budget, corruption,
+  wrong identity or canon, no overwrite, and explicit reference exchange.
+- [Construction receipt and limitations](CONSTRUCTION_RECEIPT.md).
+- No real provider/model calls, credentials, live memory, Federation
+  transmission, Figma wiring, deployment, descendant or KeyWebCo change.
