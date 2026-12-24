@@ -81,3 +81,13 @@ external execution. No deployment, merge, or KeyWebCo write was performed.
   proposed lineage identity separation.
 - No production provider, authenticated authority or descendant created.
   No external actions enabled. All remaining release criteria stay open.
+
+## 2026-12-24: directive acceptance inventory
+
+- Baseline: `498fa515f0c96a8e39117198cccfade80615a08e`.
+- `directive_coverage.json` lists DIR-000 and all 73 numbered directives
+  from the pinned canon. 28 entries have related partial offline test
+  evidence; 46 are unassessed. None are certified compliant.
+- Verified IDs and completeness, and verified every mapped test function
+  exists. Python 3.12.16: 68 offline tests passed (66 prior plus two).
+- The structurally complete inventory is not behavioral certification.

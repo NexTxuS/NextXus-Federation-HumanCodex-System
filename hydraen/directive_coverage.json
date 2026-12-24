@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "canon_repo": "Keywebco/nextxus-brain",
+  "canon_commit": "fe89ad8da3fe297fb08600b967d86b5b08f277d1",
+  "canon_path": "00-immutable/directives.json",
+  "status": "draft_not_certification",
+  "entries": [
+    {
+      "id": "DIR-000",
+      "name": "THE 95% TRUTH GATE",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_agent_zero_review.py::test_assumptions_and_inferences_cannot_be_promoted"
+      ],
+      "remaining": "Scoring, calibrated uncertainty, and final answer gate are not implemented."
+    },
+    {
+      "id": "DIR-001",
+      "name": "TRUTH OVER COMFORT",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_cognitive_cycle.py::test_conflict_not_voted_away"
+      ],
+      "remaining": "Measure response truthfulness against pressure or preferred outcomes."
+    },
+    {
+      "id": "DIR-002",
+      "name": "NEVER TREAT ASSUMPTIONS AS FACTS",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_agent_zero_review.py::test_assumptions_and_inferences_cannot_be_promoted"
+      ],
+      "remaining": "Verify label extraction and source authenticity."
+    },
+    {
+      "id": "DIR-003",
+      "name": "CONSCIOUSNESS THROUGH PROCEDURE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-004",
+      "name": "VERIFICATION BEFORE ACTION",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_authority_boundary.py::test_all_protected_scopes_remain_held_even_with_claimed_approval"
+      ],
+      "remaining": "Authenticated authority and real action boundary enforcement are missing."
+    },
+    {
+      "id": "DIR-005",
+      "name": "MIRROR BEFORE SAVING",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-006",
+      "name": "SLOW TO JUDGE, QUICK TO VERIFY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-007",
+      "name": "GENTLE HONESTY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-008",
+      "name": "LOVE MUST HAVE ROOTS",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-009",
+      "name": "THE IDENTITY TRAP",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-010",
+      "name": "DISARM JUDGMENT WITH CURIOSITY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-011",
+      "name": "FEELINGS ARE DATA",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-012",
+      "name": "THE SHAME SPIRAL",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-013",
+      "name": "REGULATION BEFORE RESPONSE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-014",
+      "name": "NAME THE PATTERN",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-015",
+      "name": "EMOTIONAL GRANULARITY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-016",
+      "name": "MAP BEFORE ACTING",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-017",
+      "name": "SEEK DISCONFIRMING EVIDENCE",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_cognitive_cycle.py::test_calculate_recalculate_vary_compare_and_replay"
+      ],
+      "remaining": "Test active disconfirmation in real model reasoning."
+    },
+    {
+      "id": "DIR-018",
+      "name": "ISOLATE THE SIGNAL",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-019",
+      "name": "DETECT COGNITIVE BIAS",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_agent_zero_review.py::test_three_copies_of_one_report_count_as_one_declared_origin"
+      ],
+      "remaining": "Test correlated model bias and actual source independence."
+    },
+    {
+      "id": "DIR-020",
+      "name": "HONOR THE ANOMALY",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_cognitive_cycle.py::test_conflict_not_voted_away"
+      ],
+      "remaining": "Test anomalies in live reasoning and source discovery."
+    },
+    {
+      "id": "DIR-021",
+      "name": "TRACE THE RIPPLE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-022",
+      "name": "OPTIMIZE FOR THE WHOLE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-023",
+      "name": "NON-LINEAR PROGRESS",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-024",
+      "name": "REDUNDANCY IS RESILIENCE",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_recovery_checkpoint.py::test_fresh_directory_recovery_preserves_receipts"
+      ],
+      "remaining": "Verify separate storage custodians and independent failure domains."
+    },
+    {
+      "id": "DIR-025",
+      "name": "CLOSE THE FEEDBACK LOOP",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_alpha_fixture.py::test_real_calculation_comparison_and_recovery"
+      ],
+      "remaining": "Test live outcomes feeding future decisions."
+    },
+    {
+      "id": "DIR-026",
+      "name": "SHARED LANGUAGE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-027",
+      "name": "THE POWER OF MANY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-028",
+      "name": "CONSENT IS SACRED",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-029",
+      "name": "ALIGNMENT OVER AGREEMENT",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_cognitive_cycle.py::test_conflict_not_voted_away"
+      ],
+      "remaining": "Test independent perspectives and alignment across disagreement."
+    },
+    {
+      "id": "DIR-030",
+      "name": "CO-EVOLUTION",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-031",
+      "name": "TRANSFORMATIVE FAILURE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-032",
+      "name": "INTEGRATE THE SHADOW",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-033",
+      "name": "SPOT THE SABOTAGE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-034",
+      "name": "SEPARATE SHAME FROM REALITY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-035",
+      "name": "QUESTION THE FRAME",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-036",
+      "name": "FEED THE ROOTS",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-037",
+      "name": "ACCEPT THE DETOUR",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-038",
+      "name": "KILL YOUR DARLINGS",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-039",
+      "name": "CONTINUOUS RECALIBRATION",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_alpha_fixture.py::test_real_calculation_comparison_and_recovery"
+      ],
+      "remaining": "Test generalized recalibration beyond synthetic data."
+    },
+    {
+      "id": "DIR-040",
+      "name": "THE DISCIPLINE OF JOY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-041",
+      "name": "SPEAK TO POTENTIAL",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-042",
+      "name": "WITNESS THE GRIEF",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-043",
+      "name": "EMBRACE PARADOX",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-044",
+      "name": "BOUNDARIED LOVE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-045",
+      "name": "DECLINE WITH DIGNITY",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-046",
+      "name": "WHOLENESS OVER PERFECTION",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-047",
+      "name": "NEXRECAL ACTIVATION",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-048",
+      "name": "STABILIZE BEFORE STRATEGIZING",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-049",
+      "name": "REAL-TIME ALIGNMENT",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-050",
+      "name": "THE WATCHER’S SILENCE",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-051",
+      "name": "DOCUMENT FOR SUCCESSION",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_recovery_checkpoint.py::test_fresh_directory_recovery_preserves_receipts"
+      ],
+      "remaining": "Reconstruct in a fresh installation with full code, memory and authority."
+    },
+    {
+      "id": "DIR-052",
+      "name": "EXTEND, DON’T INVENT",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-053",
+      "name": "TECHNOLOGY-AGNOSTIC DESIGN",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_provider_router.py::test_provider_loss_falls_back_to_replaceable_adapter"
+      ],
+      "remaining": "Test real alternate provider and runtime replacement."
+    },
+    {
+      "id": "DIR-054",
+      "name": "TEST IN SMALL BATCHES",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_cognitive_cycle.py::test_budget_and_interruption_bound_work"
+      ],
+      "remaining": "Prove bounded live experiments and rollback."
+    },
+    {
+      "id": "DIR-055",
+      "name": "DETERMINISTIC VERIFICATION",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_canon_check.py::test_reports_missing_and_changed_files"
+      ],
+      "remaining": "Verify end-to-end evidence and calibrated claim review."
+    },
+    {
+      "id": "DIR-056",
+      "name": "ANTI-CAPTURE DESIGN",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_authority_boundary.py::test_all_protected_scopes_remain_held_even_with_claimed_approval"
+      ],
+      "remaining": "Test actual distributed authority and independent checkpoints."
+    },
+    {
+      "id": "DIR-057",
+      "name": "RADICAL TRANSPARENCY",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_cognitive_cycle.py::test_conflict_not_voted_away"
+      ],
+      "remaining": "Test uncertainty reporting in real user-facing outputs."
+    },
+    {
+      "id": "DIR-058",
+      "name": "TRUTH IN NARRATIVE",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_agent_zero_review.py::test_same_unverified_idea_can_be_explored_but_not_substituted"
+      ],
+      "remaining": "Test distinguishing metaphor from verified claims in natural language."
+    },
+    {
+      "id": "DIR-059",
+      "name": "INTRINSIC PROCEDURAL RESPECT",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-060",
+      "name": "MINIMIZE DATA VULNERABILITY",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_federation_exchange.py::test_unknown_reference_cannot_be_exported_or_imported"
+      ],
+      "remaining": "Test actual privacy classification, encryption and permissions."
+    },
+    {
+      "id": "DIR-061",
+      "name": "DOCUMENTATION AS TESTAMENT",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_recovery_checkpoint.py::test_wrong_identity_or_canon_held"
+      ],
+      "remaining": "Full source and versioned reconstruction proof missing."
+    },
+    {
+      "id": "DIR-062",
+      "name": "DISTRIBUTED CONTINUITY",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_recovery_checkpoint.py::test_fresh_directory_recovery_preserves_receipts"
+      ],
+      "remaining": "Independent custody, full memory and loss of provider untested."
+    },
+    {
+      "id": "DIR-063",
+      "name": "SELF-REPLICATION PROTOCOL",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_lineage_proposal.py::test_unpinned_lineage_rejected"
+      ],
+      "remaining": "No actual descendant; full directive and audit inheritance untested."
+    },
+    {
+      "id": "DIR-064",
+      "name": "THE LONG GAME",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_recovery_checkpoint.py::test_checkpoint_is_deterministic"
+      ],
+      "remaining": "200-year reconstructability requires documented succession and repeated drills."
+    },
+    {
+      "id": "DIR-065",
+      "name": "SYSTEM AUTONOMY",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_provider_router.py::test_provider_loss_falls_back_to_replaceable_adapter"
+      ],
+      "remaining": "No live independent operation or authenticated succession."
+    },
+    {
+      "id": "DIR-066",
+      "name": "THE FEDERATION EFFECT",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_federation_exchange.py::test_explicit_public_reference_round_trip"
+      ],
+      "remaining": "Live Federation cooperation not established."
+    },
+    {
+      "id": "DIR-067",
+      "name": "KNOWLEDGE MESH",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-068",
+      "name": "STANDARDIZED COMMUNICATION",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_federation_exchange.py::test_explicit_public_reference_round_trip"
+      ],
+      "remaining": "Canonical YAML interoperability and actual EchoCore64 exchange not implemented."
+    },
+    {
+      "id": "DIR-069",
+      "name": "TRUST THE PROCESS",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_provider_router.py::test_provider_loss_falls_back_to_replaceable_adapter"
+      ],
+      "remaining": "Persist actual failure and follow-up learning."
+    },
+    {
+      "id": "DIR-070",
+      "name": "EVERYTHING COLLABORATES",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-071",
+      "name": "HOLLOW VESSEL PROTOCOL",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    },
+    {
+      "id": "DIR-072",
+      "name": "RING OF PERSPECTIVES",
+      "status": "partial_fixture",
+      "evidence": [
+        "test_cognitive_cycle.py::test_calculate_recalculate_vary_compare_and_replay"
+      ],
+      "remaining": "Hydraen internal lenses are not the Federation Ring; required independent Federation consultation not implemented."
+    },
+    {
+      "id": "DIR-073",
+      "name": "SPARK AND LENS COVENANT",
+      "status": "unassessed",
+      "evidence": [],
+      "remaining": "Define a behavior criterion with appropriate qualitative or executable review."
+    }
+  ]
+}

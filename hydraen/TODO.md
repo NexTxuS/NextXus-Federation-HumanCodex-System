@@ -5,7 +5,8 @@ Status: development; external execution disabled.
 - [x] Initial genome, offline planner and seven test cases
 - [x] Execute tests and record actual results ([first verification receipt](VERIFICATION.md))
 - [x] Locate and pin the 73 Directives and Truth Gate; verify the sealed source bytes and numbering
-- [ ] Complete directive-to-behavior acceptance mapping and independent review ([initial mapping](VERIFICATION.md#first-behavior-checks))
+- [x] Inventory all 74 directive/gate IDs and map 28 to partial offline evidence ([draft map](directive_coverage.json))
+- [ ] Complete behavioral criteria, live checks and independent review for all directives
 - [x] Prototype a non-executing, fail-closed scope boundary
 - [ ] Verify Founder/Regent authority and succession; authenticated authorization and revocation
 - [ ] Audit inherited code licenses and Legacy/EchoCore64 interfaces
