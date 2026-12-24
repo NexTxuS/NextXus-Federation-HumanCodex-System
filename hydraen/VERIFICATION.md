@@ -71,3 +71,13 @@ external execution. No deployment, merge, or KeyWebCo write was performed.
 - [Construction receipt and limitations](CONSTRUCTION_RECEIPT.md).
 - No real provider/model calls, credentials, live memory, Federation
   transmission, Figma wiring, deployment, descendant or KeyWebCo change.
+
+## 2026-12-24: offline provider, scope and lineage contracts
+
+- Baseline: `96aa1ea390a9ddcaaca8e462eed63144550ff664`.
+- Python 3.12.16: all 66 offline tests passed (55 prior plus 11 new).
+- Tested replaceable local adapters, fallback, attempt bounds, overrun and
+  contract-version rejection, fail-closed protected and unknown scopes, and
+  proposed lineage identity separation.
+- No production provider, authenticated authority or descendant created.
+  No external actions enabled. All remaining release criteria stay open.

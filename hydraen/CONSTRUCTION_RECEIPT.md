@@ -71,3 +71,26 @@ No message is actually sent to the Federation.
   deployment, live recovery exercises and Omega integration remain separate
   release gates. Neither this fixture nor a checkpoint provisions an
   autonomous agent, creates a descendant or enables external writes.
+
+## Second batch: offline adapter, authority and lineage contracts
+
+`provider_router` tests replaceable versioned local adapters, a controlled
+fallback after a fixture failure, bounded attempt count, interruption and
+rejection of an oversized response. It returns unverified proposals.
+The unit cap is per attempted local adapter, not aggregate measured token
+use or a financial limit. Production accounting, trusted provider routing,
+live interruption, timeout enforcement and real credentials remain absent.
+
+`authority_boundary` classifies known protected scopes, unknown scopes and
+offline review. Everything remains non-executing even if a caller claims
+authorization. It is a draft fail-closed boundary, not an authenticated
+authorization or revocation implementation.
+
+`lineage_proposal` records a separate proposed descendant identity,
+constitution fingerprint and audit checkpoint fingerprint. It is a
+proposal descriptor only. It does not copy memory, create an instance,
+grant credentials, transfer permission or integrate with the Federation.
+
+Final batch result: 66 offline tests passed (55 previous plus 11). The
+new tests verify these contract behaviors rather than live operational
+capability. The remaining release blockers listed above still apply.

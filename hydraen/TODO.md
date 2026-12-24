@@ -6,6 +6,7 @@ Status: development; external execution disabled.
 - [x] Execute tests and record actual results ([first verification receipt](VERIFICATION.md))
 - [x] Locate and pin the 73 Directives and Truth Gate; verify the sealed source bytes and numbering
 - [ ] Complete directive-to-behavior acceptance mapping and independent review ([initial mapping](VERIFICATION.md#first-behavior-checks))
+- [x] Prototype a non-executing, fail-closed scope boundary
 - [ ] Verify Founder/Regent authority and succession; authenticated authorization and revocation
 - [ ] Audit inherited code licenses and Legacy/EchoCore64 interfaces
 - [ ] Establish private memory storage outside public Git; secret scanning
@@ -20,7 +21,8 @@ Status: development; external execution disabled.
 - [ ] Integrate receipts into live runtime and real private durable storage; verify authority separately
 - [ ] Broader YAML/Markdown/JSONL memory and rebuildable SQLite index
 - [ ] Memory retention, contested evidence, export consent and recovery tests
-- [ ] Provider adapters, explicit budgets, offline fallback and stop controls
+- [x] Prototype offline provider adapter contract and bounded fallback tests
+- [ ] Live provider adapters, verified resource budgets and stop controls
 ## P2 — evolution and exchange
 - [ ] Isolated component replication/recombination/emulation/transmutation; reviewed promotion
 - [ ] Temporal causal analysis, trigger substitution, backtesting and forecast calibration
@@ -33,6 +35,7 @@ Status: development; external execution disabled.
 - [ ] Test provider loss, database loss, corrupted components and Federation disconnection
 - [ ] Independent constitutional review, threat model, accessibility and operator documentation
 - [ ] Signed release manifest and human approval before deployment
+- [x] Prototype a lineage proposal descriptor; no instance created
 - [ ] Prepare separately reviewed Omega seed; no private memory or credentials; no Keywebco changes without authorization
 ## Definition of done
 Each item requires implementation, tests with recorded outcomes, documentation, provenance and review. No claims of compliance or readiness before evidence. No automatic deployment or permission expansion.
