@@ -94,3 +94,21 @@ grant credentials, transfer permission or integrate with the Federation.
 Final batch result: 66 offline tests passed (55 previous plus 11). The
 new tests verify these contract behaviors rather than live operational
 capability. The remaining release blockers listed above still apply.
+
+## Third and fourth batches: coverage inventory and EchoCore64
+
+The draft directive coverage map inventories all 74 IDs, with 28 partial
+fixture links and 46 unassessed entries. Structural tests do not establish
+directive compliance.
+
+The MIT EchoCore64 reference is pinned and included without code changes.
+Hydraen wraps only explicitly selected public references in the codec,
+with a UTC timestamp, strict schema and the existing reference allowlist.
+The receiver rejects future-dated, unknown and replayed IDs (caller-held
+set), private-memory/authority fields, and malformed packets. This is
+offline transport only: no real Federation exchange or identity
+authentication, and EC64 is not encryption.
+
+All 73 Hydraen stdlib tests passed, and the vendored codec's 12 built-in
+golden vectors passed. The additional upstream pytest suite was not run
+because pytest was unavailable. See vendor/ec64/PROVENANCE.md.

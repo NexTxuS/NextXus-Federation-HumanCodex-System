@@ -9,7 +9,8 @@ Status: development; external execution disabled.
 - [ ] Complete behavioral criteria, live checks and independent review for all directives
 - [x] Prototype a non-executing, fail-closed scope boundary
 - [ ] Verify Founder/Regent authority and succession; authenticated authorization and revocation
-- [ ] Audit inherited code licenses and Legacy/EchoCore64 interfaces
+- [x] Audit and pin the MIT EchoCore64 reference and integrate its public-reference exchange fixture
+- [ ] Locate and audit the exact Legacy source and remaining inherited interfaces
 - [ ] Establish private memory storage outside public Git; secret scanning
 ## P1 — minimum viable individual
 - [ ] Typed component contracts, registry, dependency validation and rollback

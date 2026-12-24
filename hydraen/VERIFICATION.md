@@ -91,3 +91,16 @@ external execution. No deployment, merge, or KeyWebCo write was performed.
 - Verified IDs and completeness, and verified every mapped test function
   exists. Python 3.12.16: 68 offline tests passed (66 prior plus two).
 - The structurally complete inventory is not behavioral certification.
+
+## 2026-12-24: EchoCore64 public-reference interoperability
+
+- Baseline: `97be25e5ecb66f50bfde6cbbe17106684dead640`.
+- Reference source: Keywebco/echo-64@`a6e9ff65e17e5308d43fca48083c39d890b9b192` (MIT license).
+- Copied reference codec and license without modification. Hydraen's
+  wrapper selects only allowlisted public references, timestamped and
+  encoded with the pinned codec; private or authority fields are rejected.
+- Python 3.12.16: all 73 offline tests passed (68 prior plus five).
+  `python3 vendor/ec64/ec64.py test` passed all 12 built-in vectors.
+  Upstream pytest suite not run because pytest was not installed.
+- No private data transfer, network call, live authentication or KeyWebCo
+  change. See `vendor/ec64/PROVENANCE.md`.
