@@ -104,3 +104,14 @@ external execution. No deployment, merge, or KeyWebCo write was performed.
   Upstream pytest suite not run because pytest was not installed.
 - No private data transfer, network call, live authentication or KeyWebCo
   change. See `vendor/ec64/PROVENANCE.md`.
+
+## 2026-12-24: single-executive console and local provider adapter
+
+- Baseline: `09688dfb5fe80ee32ff7bd92df9aae065e795700`.
+- Reproduced the existing 73 tests and all 12 EchoCore64 built-in vectors.
+- Python 3.12.16: 87 offline unit tests passed (73 prior plus 14 new).
+  The console demo completed the three proposal stages; the unconfigured
+  local model CLI refused to run. The model API was mocked in tests.
+- [Operator instructions and boundaries](ALPHA_CONSOLE.md).
+- No live model inference, storage provisioning, authenticated authority,
+  task scheduling, production deployment, Omega transfer or KeyWebCo write.

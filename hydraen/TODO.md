@@ -41,3 +41,8 @@ Status: development; external execution disabled.
 - [ ] Prepare separately reviewed Omega seed; no private memory or credentials; no Keywebco changes without authorization
 ## Definition of done
 Each item requires implementation, tests with recorded outcomes, documentation, provenance and review. No claims of compliance or readiness before evidence. No automatic deployment or permission expansion.
+
+## 2026-12-24 — single-executive integration update
+- [x] Operator-driven calculate/recalculate/variation console, replaceable provider contract, unsupported claim receipts, additive output reservations and cooperative stop ([operator instructions](ALPHA_CONSOLE.md)).
+- [x] Implement a loopback-only Ollama adapter with explicit operator selection, canonical byte check at the model CLI boundary, bounded responses and mocked transport tests.
+- [ ] Test with a real local-only daemon/model, independent evidence retrieval, strict whole-call timeout/cancellation, actual measured aggregate resource limits, and authenticated authority. Existing P0–P3 gates remain open where indicated above.
