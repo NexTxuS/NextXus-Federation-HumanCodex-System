@@ -31,6 +31,8 @@ def main(argv=None):
     p.add_argument("--confirm-local-daemon", action="store_true",
                    help="Confirm the daemon is trusted and cloud access is disabled")
     p.add_argument("--canon", type=Path, help="Directory containing the four pinned canon files")
+    p.add_argument("--routine", action="store_true", help="Use the minimal internal lens for a routine question")
+    p.add_argument("--temporal", action="store_true", help="Include temporal perspectives")
     p.add_argument("--units", type=int, default=256, help="Reserved output units per phase")
     p.add_argument("--json", action="store_true", help="Show in-memory audit receipt; may contain question-related private data")
     args = p.parse_args(argv)
@@ -48,7 +50,8 @@ def main(argv=None):
     try:
         question = input("Question (not stored automatically): ")
         result = AlphaExecutive(provider).run(question, per_call_units=args.units,
-                                             max_total_units=args.units * 3)
+                                             max_total_units=args.units * 3, complex_task=not args.routine,
+                                             contested=not args.routine, temporal=args.temporal)
     except KeyboardInterrupt:
         print("\nStopped by operator. No action authorized.")
         return 130
@@ -57,6 +60,7 @@ def main(argv=None):
         return 2
     print(f"\nHYDRAEN ALPHA — {'SYNTHETIC DEMO' if args.demo else 'UNVERIFIED LOCAL MODEL PROPOSALS'}")
     print(f"Status: {result.stop_reason}; reserved output units: {result.reserved_units}; execution disabled")
+    print("Requested perspectives: " + ", ".join(result.perspectives))
     for phase, receipt in zip(result.phases, result.journal.entries):
         print(f"\n{phase.upper()} — {receipt.evidence_status}\n{safe_terminal(receipt.claim)}")
     if args.json:

@@ -115,3 +115,16 @@ external execution. No deployment, merge, or KeyWebCo write was performed.
 - [Operator instructions and boundaries](ALPHA_CONSOLE.md).
 - No live model inference, storage provisioning, authenticated authority,
   task scheduling, production deployment, Omega transfer or KeyWebCo write.
+
+## 2026-12-24: typed registry and operator-selected Lens
+
+- Baseline: `a8bdf0cbfd129384d41656231834f5b9b688efbc`.
+- Python 3.12.16: all 94 tests passed (87 prior plus seven new).
+  Re-ran all 12 EchoCore64 built-in vectors. The routine console demo selected
+  Null only, and tests confirm the temporal and complex alternatives.
+- Tested dependency order/deduplication, incompatible and cyclic requirements,
+  isolation without rewriting the baseline, standby-only candidate staging,
+  protected capability holds and no provider calls after isolation.
+- [Registry contract and limits](COMPONENT_REGISTRY.md).
+- No authenticated promotion, real provider, live process isolation, actual
+  state migration, independent review, or external execution was performed.

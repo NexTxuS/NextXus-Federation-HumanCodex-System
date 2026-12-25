@@ -69,3 +69,12 @@ capability registry and adaptive Lens, add independent claim/evidence retrieval,
 harden resource interruption/accounting, integrate private persistent storage,
 and implement authenticated Federation exchange. No external action or Omega
 transfer is authorized by a proposal or its receipt.
+
+## Registry and task lens update
+
+The next batch added the wired capability registry and explicit routine/temporal
+lens selection; see [COMPONENT_REGISTRY.md](COMPONENT_REGISTRY.md). A missing,
+inactive, incompatible or over-budget required capability prevents provider calls.
+Use `--routine` for a simple task and optionally `--temporal` for time-dependent
+reasoning; the default remains complex/contested. This is not dynamic risk
+classification or a reduction in the three provider calls.

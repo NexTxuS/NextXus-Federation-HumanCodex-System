@@ -46,3 +46,8 @@ Each item requires implementation, tests with recorded outcomes, documentation, 
 - [x] Operator-driven calculate/recalculate/variation console, replaceable provider contract, unsupported claim receipts, additive output reservations and cooperative stop ([operator instructions](ALPHA_CONSOLE.md)).
 - [x] Implement a loopback-only Ollama adapter with explicit operator selection, canonical byte check at the model CLI boundary, bounded responses and mocked transport tests.
 - [ ] Test with a real local-only daemon/model, independent evidence retrieval, strict whole-call timeout/cancellation, actual measured aggregate resource limits, and authenticated authority. Existing P0–P3 gates remain open where indicated above.
+
+## 2026-12-24 — typed registry and Lens update
+- [x] Immutable typed descriptors, versioned dependency validation, selection cost bound, isolation snapshot and compatible standby replacement descriptor; integrated into the executive.
+- [x] Operator-selected routine/temporal lens flags and capability holds before provider calls.
+- [ ] Full twelve-organ registry, verified code provenance, authenticated promotion/rollback, actual health/isolation, autonomous risk classification and measured Lens budgets remain pending ([registry contract](COMPONENT_REGISTRY.md)).
